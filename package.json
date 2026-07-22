@@ -1,7 +1,11 @@
 {
     "author": "Steven Olmsted <steven.olm@gmail.com>",
     "bugs": "https://github.com/solmsted/selune/issues",
-    "description": "Class for calculating the phase of a moon on a given day",
+    "dependencies": {
+        "isotropic-error": "~0.14.0",
+        "isotropic-make": "~0.14.0"
+    },
+    "description": "Calculate the phase of a moon on a given day",
     "devDependencies": {
         "isotropic-dev-dependencies": "~0.4.0"
     },
