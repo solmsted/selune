@@ -1,10 +1,10 @@
-import _calculateMoonPhases from '../lib/calculate-moon-phases.js';
 import _chai from 'isotropic-dev-dependencies/lib/chai.js';
+import _selune from '../lib/selune.js';
 import _test from 'node:test';
 
-_test.describe('calculate-moon-phases', () => {
+_test.describe('selune', () => {
     _test.it('should calculate moon phases', () => {
-        _chai.expect(_calculateMoonPhases({
+        _chai.expect(_selune({
             synodicPeriod: 8
         })).to.deep.equal([{
             icon: '🌕',

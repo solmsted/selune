@@ -1,13 +1,7 @@
 {
     "author": "Steven Olmsted <steven.olm@gmail.com>",
-    "bugs": "https://github.com/solmsted/harptos/issues",
-    "dependencies": {
-        "isotropic-error": "~0.14.0",
-        "isotropic-make": "~0.14.0",
-        "isotropic-property-chainer": "~0.15.0",
-        "roll-of-years": "~0.1.0"
-    },
-    "description": "Class for representing a date in the Calendar of Harptos",
+    "bugs": "https://github.com/solmsted/selune/issues",
+    "description": "Class for calculating the phase of a moon on a given day",
     "devDependencies": {
         "isotropic-dev-dependencies": "~0.4.0"
     },
@@ -18,40 +12,32 @@
     "files": [
         "lib"
     ],
-    "homepage": "https://github.com/solmsted/harptos",
+    "homepage": "https://github.com/solmsted/selune",
     "keywords": [
-        "calendar",
-        "calendar of harptos",
-        "d&d",
-        "dalereckoning",
-        "day",
-        "days",
-        "date",
-        "dnd",
-        "dr",
-        "dragon",
-        "dragons",
-        "dungeon",
-        "dungeons",
-        "dungeons & dragons",
-        "dungeons and dragons",
-        "faerun",
-        "faerûn",
+        "crescent",
+        "first quarter",
         "forgotten realms",
-        "harptos",
-        "month",
-        "months",
+        "full moon",
+        "gibbous",
+        "last quarter",
+        "lunar",
+        "lunar phase",
         "moon",
+        "moon phase",
+        "new moon",
+        "phase",
+        "quarter",
         "selune",
         "selûne",
-        "tenday",
-        "year",
-        "years"
+        "synodic",
+        "synodic period",
+        "waning",
+        "waxing"
     ],
     "license": "CC-BY-SA-3.0",
-    "main": "lib/harptos.js",
-    "name": "harptos",
-    "repository": "solmsted/harptos",
+    "main": "lib/selune.js",
+    "name": "selune",
+    "repository": "solmsted/selune",
     "scripts": {
         "lint": "eslint eslint.config.js lib test",
         "posttest": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json check-coverage",
@@ -61,5 +47,5 @@
         "test": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json node --test"
     },
     "type": "module",
-    "version": "0.0.1"
+    "version": "0.0.0"
 }
